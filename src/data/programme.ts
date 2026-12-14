@@ -1,0 +1,81 @@
+import { venueAddress } from "./site";
+/** Approved copy from IMPLANT IGNITE website brief. */
+export const programme = {
+  title: "IMPLANT IGNITE",
+  shortTitle: "IMPLANT IGNITE",
+  headline: "Your blueprint for a career in implant dentistry.",
+  strapline: "Less lecturing. More doing. Let’s get you placing implants.",
+  introduction: "You’ve thought about getting into implant dentistry. Now it’s time to take that first step.",
+  overview: "Welcome to IMPLANT IGNITE, HEADROW Academy’s practical, hands-on implant training programme for general dentists who want to get started. Combine essential knowledge with meaningful practical experience: learn the fundamentals, develop hands-on surgical skills and build the confidence to begin your implant journey safely.",
+  teachingApproach: "No unnecessary complexity. No endless lectures. Just quality teaching, practical training and support from experienced implant clinicians who understand the realities of everyday dentistry.",
+  blueprintTitle: "The Implant Blueprint",
+  blueprintIntro: "Everything you need to get started. One practical programme.",
+  get blueprint() { return [
+    "Hands-on surgical training focused on real-world clinical skills.",
+    "Essential theory delivered clearly and concisely.",
+    "Teaching from experienced, practicing implant surgeons.",
+    "Mentorship and ongoing clinical guidance.",
+    `Your own ${this.kitName}.`,
+    `${this.implantName} to help you get started.`,
+    "Training with a comprehensive, high-quality Italian implant system.",
+  ]; },
+  blueprintOutcome: "Leave with more than knowledge: a clear pathway, practical experience, the right equipment and the confidence to take your next steps in implant dentistry with appropriate mentorship and support.",
+  closingTitle: "It’s time to get practical",
+  closing: "Learn the essentials. Develop the skills. Build your confidence. Your implant journey starts here.",
+  clinicalNote: "The course provides foundational education and practical training. Independent implant placement depends on the individual dentist’s competence, case selection, supervision and relevant professional guidance.",
+  delivery: "All eight teaching days are delivered in person.",
+  learners: "General dentists taking their first steps into implant dentistry.",
+  mentorship: "Mentorship and ongoing clinical guidance support your next steps. Combine practical experience with guidance from experienced, practicing implant clinicians as you begin your implant journey.",
+  get keyPoints() { return [
+    { k: "Hands-on training included", v: "Practical implant training at no extra cost with your course package." },
+    { k: "8 days in person", v: "Four two-day teaching blocks, all delivered face to face." },
+    { k: "Leading-tutor mentorship", v: "Mentorship from a leading implant tutor, included at no extra cost." },
+    { k: this.kitName, v: `Your own ${this.kitName} and ${this.implantName}, included in your ${this.feeNotice} course package.` },
+  ]; },
+  accredited: false,
+  contactDays: 8,
+  blocks: 4,
+  daysPerBlock: 2,
+  mentorshipIncluded: true,
+  surgicalKitIncluded: true,
+  implantsIncluded: 10,
+  kitName: "Leader Medica FIVE standard surgical kit",
+  implantBrand: "Leader Medica",
+  fee: 7795,
+  trainingAdditionalFee: 0,
+  mentorshipAdditionalFee: 0,
+  dates: "Wednesday 27 and Thursday 28 January 2027",
+  /** ISO date of the confirmed first teaching day, used for search listings. */
+  startDate: "2027-01-27",
+  venue: venueAddress,
+  get feeNotice() { return `£${this.fee.toLocaleString("en-GB")}`; },
+  /** Confirmed first-block wording, derived from `dates` so the two never drift apart. */
+  get blockOne() { return this.dates; },
+  get implantName() { return `${this.implantsIncluded} ${this.implantBrand} implants`; },
+  /** The two inclusions the course package must always present prominently. */
+  get inclusions() { return [this.kitName, this.implantName]; },
+  get valueHeadline() { return `Your Surgical Kit & First ${this.implantsIncluded} Implants Included.`; },
+  valueBenefit: "Hands-on training and mentorship from a leading implant tutor included at no extra cost.",
+  get packageCopy() { return `Your ${this.feeNotice} course package includes the ${this.kitName} and ${this.implantName}. Hands-on training and mentorship from a leading implant tutor are included at no extra cost.`; },
+  cta: "Register your interest",
+  exploreCta: "Explore IMPLANT IGNITE",
+  enquiryCopy: "First block: Wednesday 27 and Thursday 28 January 2027 at Headrow Academy, Leeds. Ask the Academy about the remaining blocks or the programme.",
+};
+
+export const teachingDays = [
+  { day: 1, title: "Patient assessment", detail: "Implant biology and anatomy, patient selection, medical and periodontal risks, treatment options, consent and when to refer." },
+  { day: 2, title: "Treatment planning", detail: "Plan from the intended restoration, review scans and CBCT case examples, and work through implant positioning." },
+  { day: 3, title: "Surgical skills", detail: "Surgical setup, asepsis, flap design, suturing and postoperative care, with hands-on practice." },
+  { day: 4, title: "Implant placement workshop", detail: "Practice placement on models using the surgical kit and work through positioning, stability and common surgical decisions." },
+  { day: 5, title: "Components and records", detail: "Identify restorative components, practice scans and impressions, and prepare a laboratory prescription." },
+  { day: 6, title: "Fit and review", detail: "Practice fitting a single implant crown, checking seating and occlusion, and managing common restorative issues." },
+  { day: 7, title: "Complications and maintenance", detail: "Recognise common complications and peri-implant disease, and plan follow-up and maintenance." },
+  { day: 8, title: "Assessment and case planning", detail: "Complete a knowledge check, practical assessment and case discussion." },
+];
+
+export const programmeBlocks = [
+  { n: "01", name: "Assess and plan", days: teachingDays.slice(0, 2) },
+  { n: "02", name: "Place the implant", days: teachingDays.slice(2, 4) },
+  { n: "03", name: "Restore the implant", days: teachingDays.slice(4, 6) },
+  { n: "04", name: "Maintain and assess", days: teachingDays.slice(6, 8) },
+];

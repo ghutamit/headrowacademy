@@ -1,0 +1,56 @@
+# Current work
+- [x] Added the five supplied policies to the legal pages, wrote the Cookie Policy, added the booking agreement to the booking page, confirmation page and welcome email, and added a cookie and privacy notice that asks again every 7 days.
+- [ ] Owner to review the agent-written Cookie Policy wording.
+- [x] Linked Titan Implants (https://www.titanimplants.co.uk/) from the footer partner list, the resource hub, each system resource centre's catalogue section, the BOPT instruments reference, the About page's Titan Implants card and the implant course's included-kit section; all open in a new tab with safe rel, verified in the live preview at desktop width and covered by 7 new tests (61 passing).
+- [x] Availability status now matches reality: IMPLANT IGNITE and BOPT MASTERCLASS show Booking Open, the "Further 2027 Dates: To Be Announced" row is gone from the BOPT dates list, and only GUIDED UNLOCKED (date TBC) shows Registration Opening Soon; the outdated "dates to be announced" news article carries the confirmed 4 February 2027 date.
+- [x] Update Implant block 1 to 27/28 January 2027, BOPT to 4 February 2027, and countdown to Implant start; review Aman imagery.
+- [x] Add GUIDED UNLOCKED, reorder courses and update fees across pages, enquiries and Stripe checkout.
+- [x] Verify three-course navigation and payment choices across phone, tablet and desktop.
+- [ ] Obtain authentic guided kit imagery from the owner before publication.
+- [ ] Owner to correct the Stripe product descriptions shown on the payment form: BOPT still reads "Full course payment £995" (now £1,495) and IMPLANT IGNITE needs its kit/implant wording and £7,795 checked. Only the owner can edit these in the Payments dashboard; the change syncs to live on the next publish.
+- [x] GUIDED UNLOCKED date shown as TBC; all courses run at the Headrow Academy address (18/11/2026).
+- [x] Add both confirmed courses to Stripe and connect embedded full-payment checkout with private booking records; both test purchases confirmed and read back at £995 and £5,995, VAT exempt; 25 tests passed.
+- [ ] Enable three-payment checkout after collection timing and review of the proposed 50% credit surcharge are supplied. Cancellation/refund/course-switching policy is also unconfirmed; no automatic refunds or changes are enabled.
+- [ ] Publish updated course prices and the new course to sync the live catalogue; real-money transaction remains untested.
+- [x] Make BOOK NOW primary and Register your interest smaller throughout the website; verified 24 public pages on phone and desktop, booking navigation, both course selections and interest submission; 17 existing tests passed. Booking/payment and enquiries remain unconnected.
+- [x] Create three new hands-on training illustrations only for Implant course imagery on its page, homepage, interest and booking references; preserved uploaded event photography and BOPT/product imagery. Verified all placements and course navigation at four widths, plus 17 tests.
+- [x] Highlight the £5,995 combined value of the surgical kit and 10 implants, with training and leading-tutor mentorship at no extra cost, across the Implant hero, homepage, booking, interest page and shared references; verified four widths, the course interest journey and 17 tests.
+- [x] Apply Aman’s November brief to both course pages, homepage and shared references; distinguish natural-tooth BOPT from implant training, update inclusion to 10 implants and remove accreditation wording. Verified four pages at 1280, 895, 393 and 320px, both course-specific interest forms and 16 tests. Enquiries and payment remain unconnected.
+- [x] Rename both programmes throughout the site, update the programme heading, and replace shared restoration imagery with the supplied landscape photo pair; verified nine pages at 1280, 895, 393 and 320px, both restoration viewers and booking selections, with fifteen tests passing.
+- [x] Show the Implant Startup fee with a Book Now action on its course banner and the homepage banner, keeping Register your interest as a secondary action; verified at 1280 and 393px with fifteen tests passing.
+- [x] Soften homepage image edges without redrawing implants, contrast the opening action band, and replace prominent waitlist actions with a two-course booking page; verified at 1280, 895 and 393px with twelve tests passing. Booking/payment remain unconnected and clearly disclosed.
+- [x] Update Implant Startup to £5,995 everywhere and show confirmed prices and features on both course banners; verified desktop/mobile pages and ten tests passed.
+- [x] Update Implant Startup practical-training and non-accredited positioning, assigned mentorship, six implants and £6,000 fee; verified course and homepage at desktop/mobile widths and ten tests passed.
+- [x] Try a white homepage opening, move pathways immediately below it, use the genuine page 29 crown for restoration references, and remove the depth section and its navigation link; verified at 1280, 393 and 320px with nine existing tests passing.
+- [x] Add and verify a shared back-to-top arrow and compact mobile clinical journey navigation, preserving genuine photos.
+- [x] Replace the old programme and all website references with The Implant Startup's approved copy and eight-day programme.
+- [x] Update the course enquiry journey and verify desktop/mobile presentation, old URL redirect, links and eight inclusion/programme tests. Enquiries remain explicitly unconnected, as before.
+- [x] Integrate the supplied Level 7 syllabus, preserving proposed award status and clinical scope.
+- [x] Add all supplied tutor biographies and genuine photographs; retain the source’s Sheriff/Sherif spelling pending clarification.
+- [x] Add complete BOPT instruments and IL/IL WIDE catalogue downloads and sourced resource information; flag the mandrel-code discrepancy.
+- [x] Verify document links, programme details, all seven loaded tutor photographs and mobile/desktop layouts at 320, 393 and 1280px; 12 tests passed.
+- [x] Verify the compact mobile opening, full-width actions and phone menu at 320, 375 and 393px, plus tablet and desktop; no horizontal overflow or page errors.
+- [x] Add more launch-aware course actions to the homepage; nine BOPT waitlist actions verified.
+- [x] Add explicit Previous/Next controls to the seven-stage programme; progression verified on desktop and mobile.
+- [x] Improve the clinical viewer’s image sizing, stage navigation and caption layout on desktop and mobile; direct selection, boundary controls, genuine image loading and page fit verified without page errors.
+- [x] Strengthen campaign highlights on every page: heading rules, primary actions, facts, forms, filters and interactive states; preserve logos and Titan-specific colours.
+- [x] Verify highlights and screen fit across all content pages; all 21 pages checked with no page errors or horizontal overflow.
+- [x] Replace sequential clinical chapters with one accessible stage viewer retaining original photos and captions.
+- [x] Repeat launch-aware course booking/waitlist CTAs at additional homepage decision points; five contextual waitlist buttons verified.
+- [x] Apply selected Fine rules and labels v4 to plans, pathways and course-step numbers, retaining existing content and imagery.
+- [x] Verify stage selection, previous/next navigation, repeated CTAs and screen fit; no page errors.
+- [x] Extend the editable course campaign highlight across the website, preserving monochrome logos and Titan resource colours.
+- [x] Add contextual BOPT course calls to action throughout the browsing journey.
+- [x] Generate fresh image-led chapter directions with Academy lettering and recommended light/dark contrast with vermilion details; retain supplied images and wording in implementation.
+- [x] Implement the selected Monolithic Chapter Stage refinement; verify seven original photos, exact captions and chapter fit on wide and narrow screens with no page errors.
+- [x] Verify site-wide highlights, course links, mobile menu, and narrow-screen layout; complete clinical-stage checks after design selection.- [x] Nov 17: Implant fee £6,795 (site + Stripe test/live), Implant block 1 22–23 Apr 2027, BOPT 29 Apr 2027 with 7h verified CPD, Leeds venue/address/phone, "Practice It.", live-surgery images with Aman, Savan and Reza.
+- [ ] Google Business listing for Headrow Academy — waiting on the owner to connect their Google Business Profile account.
+- [ ] Confirm whether "kit + 10 implants worth £5,995" stays now the fee is £6,795; confirm remaining Implant block dates.
+- [x] Nov 18: Make IMPLANT IGNITE inclusions highly visible at £7,795 ("Your Surgical Kit & First 10 Implants Included." with the Leader Medica FIVE standard surgical kit and 10 Leader Medica implants on the course card, homepage section, detail page and booking list); BOPT MASTERCLASS confirmed at £1,495 with its natural-tooth positioning unchanged. Verified desktop/phone and 40 tests.
+- [x] Nov 17: Site-wide spelling: every "practise"/"practising" is now "practice"/"practicing".
+- [x] Forms email info@headrowacademy.uk + sender confirmation; booking welcome email (waits on email domain verification)
+- [x] Nov 18: Privacy and Cookie Policies name Headrow Academy (not the platform) as collecting analytics for its own use; footer social links removed until addresses are supplied.
+- [ ] Unsubscribe line at the bottom of emails: waiting on the owner to confirm its wording from a received email (it is added by the email service and can't be viewed or edited from the site).
+
+- [x] Google Search Console: headrowacademy.uk added as its own listing in Caravelli account, verified, sitemap submitted
+- [ ] Share the site's code with the owner's chosen person: clean source packaged as headrow-academy-site.zip in Files (318 files, no dependencies or build output). Owner to upload it to their existing GitHub repository; Lovable Git sync cannot link a repository that already exists.

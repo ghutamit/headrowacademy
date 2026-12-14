@@ -1,0 +1,11 @@
+export const main = { backgroundColor: '#ffffff', fontFamily: 'Helvetica, Arial, sans-serif', color: '#111111' }
+export const container = { maxWidth: '560px', margin: '0 auto', padding: '40px 28px' }
+export const brand = { fontSize: '13px', letterSpacing: '4px', fontWeight: 700, margin: '0 0 6px' }
+export const rule = { borderTop: '2px solid #D94826', margin: '0 0 32px', width: '48px' }
+export const h1 = { fontSize: '26px', lineHeight: '1.25', fontWeight: 700, margin: '0 0 20px' }
+export const text = { fontSize: '15px', lineHeight: '1.6', margin: '0 0 16px', color: '#333333' }
+export const label = { fontSize: '11px', letterSpacing: '2px', textTransform: 'uppercase' as const, color: '#D94826', fontWeight: 700, margin: '24px 0 4px' }
+export const small = { fontSize: '12px', lineHeight: '1.6', color: '#777777', margin: '32px 0 0' }
+export const link = { color: '#D94826', textDecoration: 'underline' }
+export const ADDRESS = 'Headrow Academy, Unit 6, Cross York Street Studios, Cross York Street, Leeds LS2 7BL'
+export const PHONE = '+44 7548 315529'
